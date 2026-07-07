@@ -6,16 +6,48 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rancho&effect=shadow-multiple">
     <link href="https://fonts.googleapis.com/css2?family=Oi&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Porte folio</title>
 </head>
 <body>
-    <header>
+
+    <header class="container">
+
+        <div class="row">
+            <div class="col-12">
+                <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#">Navbar</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                            <a class="nav-link" href="#">Features</a>
+                            </li>
+                            <li class="nav-item">
+                            <a class="nav-link" href="#">Pricing</a>
+                            </li>
+                            <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                            </li>
+                        </ul>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
         <nav class="navbar">
             <ul class="navbar-link">
-                <li class="container itemnav"><a href="#">Home</a></li>
-                <li class="container itemnav"><a href="./lang_py.html">Python vs Eric</a></li>
-                <li class="container itemnav"><a href="#">None</a></li>
-                <li class="container itemnav"><a href="#meslanguages">Mes languages</a></li>
+                <li class="itemnav"><a href="#">Home</a></li>
+                <li class="itemnav"><a href="./lang_py.html">Python vs Eric</a></li>
+                <li class="itemnav"><a href="#">None</a></li>
+                <li class="itemnav"><a href="#meslanguages">Mes languages</a></li>
             </ul>
             <div class="logonav">
                 <img id="logo0" src="images/photo.jpeg" alt="photo eric" title="Home" height="50px">
@@ -23,7 +55,7 @@
         </nav>
         <hr>
     </header>
-    <main>
+    <main class="container">
         <section>
             <div id="pretitle">
                 <h1>Eric</h1>
@@ -81,5 +113,6 @@
     <footer>
         <p>fais by eric</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
 </body>
 </html>
