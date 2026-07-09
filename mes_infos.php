@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <title>Infos</title>
+    <title>PorteFolio</title>
 </head>
 <body class="p-3 mb-2 bg-secondary text-white">
      <header class="container">
@@ -20,13 +20,13 @@
                         <div class="collapse navbar-collapse" id="navbarNav">
                         <ul class="navbar-nav">
                             <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+                            <a class="nav-link active" aria-current="page" href="./index.php">Home</a>
                             </li>
                             <li class="nav-item">
-                            <a class="nav-link" href="./lang_py.html">Les languages</a>
+                            <a class="nav-link" href="./lang_py.php">Les languages</a>
                             </li>
                             <li class="nav-item">
-                            <a class="nav-link" href="./mes_infos.html">Mes infos</a>
+                            <a class="nav-link" href="./mes_infos.php">Mes infos</a>
                             </li>
                         </ul>
                             <form class="d-flex">
