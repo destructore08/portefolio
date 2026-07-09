@@ -30,7 +30,7 @@
                             <a class="nav-link" href="./lang_py.html">Les languages</a>
                             </li>
                             <li class="nav-item">
-                            <a class="nav-link" href="#">Mes infos</a>
+                            <a class="nav-link" href="./mes_infos.html">Mes infos</a>
                             </li>
                         </ul>
                             <form class="d-flex">
