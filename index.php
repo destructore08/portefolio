@@ -64,7 +64,7 @@
                         <h2 class="card-title text-center">premier language</h2>
                         <h6 class="card-subtitle mb-2 text-body-secondary">html css</h6>
                         <h5 class="card-text"><a class="btn btn-outline-success" href="./lang_py.html#html">cliquer pour voir les infos</a></h5>
-                        <img class="card-img-top" style="width: 50%;" src="images/htmlcss.png" alt="logo1">
+                        <img class="card-img-top" src="images/htmlcss.png" alt="logo1">
                     </div>
                 </div>
             </div>
@@ -74,27 +74,27 @@
                         <h2 class="card-title text-center">deuxieme language</h2>
                         <h6 class="card-subtitle mb-2 text-body-secondary">batch</h6>
                         <h5 class="cardtext"><a class="btn btn-outline-success" href="./lang_py.html#batch">cliquer pour voir les infos</a></h6>
-                        <img src="images/batch.jpeg" class="card-img-top" style="width: 15%;" alt="logo2" width="20%">
+                        <img src="images/batch.jpeg" class="card-img-top" style="width: 37%;" alt="logo2">
                     </div>
                 </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3">
+            <div class="col-12 col-md-6 col-lg-3" style="width: 25%;">
                 <div class="card" id="meslanguages3"> 
                     <div class="card-body">
                         <h2 class="card-title text-center">troisième language</h2>
                         <h6 class="card-subtitle mb-2 text-body-secondary">JS</h6>
                         <h5 class="card-text"><a class="btn btn-outline-success" href="./lang_py.html#js">cliquer pour voir les infos</a></h5>
-                        <img src="images/JS.png" class="card-img-top" alt="logo3" style="width: 50%;">
+                        <img src="images/JS.png" class="card-img-top" alt="logo3" style="width: 67%;">
                     </div>
                 </div>
             </div>
-            <div class="col-12 col-md-6 col-lg-3">
+            <div class="col-12 col-md-6 col-lg-3" style="width: 25%;">
                 <div class="card" id="meslanguages4"> 
                     <div class="card-body">
                         <h2 class="card-title text-center">Quatrieme language</h2> 
                     <h6 class="card-subtitle mb-2 text-body-secondary">python</h6>
                     <h5 class="card-text"><a class="btn btn-outline-success" href="./lang_py.html#python">cliquer pour voir les infos</a></h5>
-                    <img src="images/python.png" class="card-img-top" alt="logo4" style="width: 50%;">
+                    <img src="images/python.png" class="card-img-top" alt="logo4" style="width: 55%;">
                     </div>
                 </div>
 
