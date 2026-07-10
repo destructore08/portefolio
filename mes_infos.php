@@ -8,9 +8,29 @@
 </head>
 <body class="p-3 mb-2 bg-secondary text-white">
      <header class="container">
-        <?php include("./composants/navbar.php") ?>
+        <?php
+         include("./composants/navbar.php") 
+         ?>
+         <hr>
     </header>
 
+    <main class="container">
+        <section class="row">
+            <div class="col-5 offset-4">
+                <div style="width: 50%; text-align: center;" class="alert alert-warning" role="alert">
+                    En fabrications
+                </div>
+            </div>
+            <div class="card" style="width: 18rem;">
+            <img src="..." class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Card title</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    <a href="#" class="btn btn-primary">Go somewhere</a>
+                </div>
+            </div>
+        </section>
+    </main>
     <footer>
         <?php include("./composants/footer.php") ?>
     </footer>
