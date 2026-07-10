@@ -12,7 +12,7 @@
                     <a class="nav-link active" aria-current="page" href="./index.php">Home</a>
                     </li>
                     <li class="nav-item">
-                    <a class="nav-link" href="./lang_py.php">Les languages</a>
+                    <a class="nav-link" href="./mesproject.php">mes projets</a>
                     </li>
                     <li class="nav-item">
                     <a class="nav-link" href="./mes_infos.php">Mes infos</a>
