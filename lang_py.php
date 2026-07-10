@@ -40,48 +40,105 @@
                 <div class="accordion" id="accordionExample">
                     <div class="accordion-item">
                         <h2 class="accordion-header">
-                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                            Premier Projects
-                        </button>
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                Premier Projects, <b>Un Server Minecraft</b>
+                            </button>
                         </h2>
                         <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-                        <div class="accordion-body">
-                            Dev Mini launcher mc <hr>
-
-Dans mon passer de dev, j'ai voulu recréer un luancher minecraft en python
-
-pour sa je suis passer par plusieur étape
-l'api du launcher , c'est a dire dévellopper le téléchargement des fichier, avec un system de fichier json principalement , avec comme intégration la modification du nom et de l'id (mode crack) .
-<br>Pas de premium car mojang fais payer les tokens de connexion
-<br>ensuite une fois le cli de fais
-<br>il faut faire l'ui 
-<br>les modules utilisé principalement sont : os, json, mcpi ou minecraft_python
-customtkinter pour l'ui
-<br>
-le logiciel assez simple a prendre en main, avec une interface minimaliste mais fonctionnel
-pas de possibilité de rejoindre les server premium 
-monde solo oui, ainsi que les servers crack
-<br>
-d'autre launcher comme Tlauncher , Azlauncher sont possible au crack
-attention, ne télécharger pas n'importe quoi sur internet 
-toujours regardez l'authenticiter et la securiter du site web, avec notamment le "https" et le cadenas, ainsi que les RGPD , les TERMS, la Privacy page et la security page
+                            <div class="accordion-body">
+                                <p>Le projet de ma vie d'ados</p><hr>
+                                <p>
+                                    Comment j'en suis arrivée a cette idée ?<br>
+                                    Comment j'ai fais et avec quelles config ?
+                                    Quelle moyen j'ai utilisé pour pouvoir réussir ?
+                                </p>
+                                <button class="btn btn-primary">
+                                    <a style="color: black;" href="#PreServ">En savoir Plus</a>
+                                </button>
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <div class="accordion-item">
-                    <h2 class="accordion-header">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                        Deuxiemes projects
-                    </button>
-                    </h2>
-                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-                        <div class="accordion-body">
-                            Dans mon passer de dev, j'ai connu discord en 2019
-a l'époque on avais discordjs avec npm
-j'ai devellopper mon premier bot pour m'amuser
-il pouvais faire des commandes simple type "!test"
-aujoud'hui c'est avec un "/"
-on avais beacoup plus de liberté pour faire des bots, mais aussi plus de probleme
-j'analysais le source code de MEE6 avant d'etre bloquer et aujourd'hui je ne serais pas capable de dev ce que j'ai fais a l'époque du au changement de la societe , options tous réapprendre 
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Deuxiemes projects: <b>Dev Mini launcher Minecraft</b>
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <p>L'avancement du projet</p><hr>
+                                <p>
+                                    Quelle moyen j'ai utilisée ?
+                                    Avec quelle languages de programmation ?
+                                    Les differents support que j'ai utilisée
+                                </p>
+                                <button class="btn btn-primary">
+                                    <a style="color: black;" href="#PreServ2">En savoir Plus</a>
+                                </button>
+                            </div>
+                        </div>
+                    </div> 
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTree" aria-expanded="false" aria-controls="collapseTwo">
+                                Troisième projet: <b>Discord bot</b>
+                            </button>
+                        </h2>
+                        <div id="collapseTree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <p>Un bot discord a l'ancienne</p><hr>
+                                <p>
+                                    Quelle techno j'ai utiliser ?
+                                    Quelle moyen j'ai mobiliser ?
+                                    Discord est-il bien ?
+
+                                </p>
+                                <button class="btn btn-primary">
+                                    <a style="color: black;" href="#PreServ2">En savoir Plus</a>
+                                </button>
+                            </div>
+                        </div>
+                    </div> 
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefours" aria-expanded="false" aria-controls="collapseTwo">
+                                Quatrieme projet: <b>La programmation générale</b>
+                            </button>
+                        </h2>
+                        <div id="collapsefours" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <p>Pourquoi programmer</p><hr>
+                                <p>
+                                    Comment je me suis lancez ?
+                                    Pourquoi sa et pas autre chose ?
+                                    Comment j'ai fais ? 
+                                </p>
+                                <button class="btn btn-primary">
+                                    <a style="color: black;" href="#PreServ4">En savoir Plus</a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapsefive" aria-expanded="false" aria-controls="collapseTwo">
+                                Cinquième projet: <b>Mon future</b>
+                            </button>
+                        </h2>
+                        <div id="collapsefive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                <p>Ce que je veux plus tard</p><hr>
+                                <p>
+                                    Quelles idée j'ai ?
+                                    Comment je vais faire ?
+                                    Quelles moyen technique je vais utiliser ?
+                                </p>
+                                <button class="btn btn-primary">
+                                    <a style="color: black;" href="#PreServ5">En savoir Plus</a>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
